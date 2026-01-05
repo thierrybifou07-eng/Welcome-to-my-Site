@@ -1,19 +1,17 @@
 function verif() {
     let email = document.getElementById("email");
-    let nom = document.getElementById("name");
+    let usersName = document.getElementById("name");
     let message = document.getElementById("text");
-
-    let ok = true;
 
     // Initialisation des bordures
     email.style.border = "";
-    nom.style.border = "";
+    usersName.style.border = "";
     message.style.border = "";
 
     // Vérification des champs vides
-    if (email.value === "" || nom.value === "" || message.value === "") {
+    if (email.value === "" || usersName.value === "" || message.value === "") {
         if (email.value === "") email.style.border = "2px solid red";
-        if (nom.value === "") nom.style.border = "2px solid red";
+        if (usersName.value === "") usersName.style.border = "2px solid red";
         if (message.value === "") message.style.border = "2px solid red";
 
         alert("veuillez remplir tous les champs.");
